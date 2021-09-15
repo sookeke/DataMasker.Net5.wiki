@@ -1,8 +1,8 @@
-#Overview
+# Overview
 
 Data classification helps us to categorize data in a way that conveys the sensitivity of information, such as data that must be safeguarded for confidentiality, integrity, and availability. Data classification is the process of sorting and categorizing data into various types, forms or any other distinct class. Data classification enables the separation and classification of data according to data set requirements for various business or personal objectives. It is mainly a data management process.
 
-##DATA CLASSIFICATION POLICY
+## DATA CLASSIFICATION POLICY
 
 A data classification policy is primarily concerned with the management of information to ensure that sensitive information is handled well with respect to the threat it poses to an organization. It also factors in how this gathered data is being used and structured within an organization to allow authorized personnel to get the right pieces of information at the right time, while aiding in ensuring that only those who are authorized can view or access information. The database of any organization contains data which differs in its level of sensitivity, i.e., some data are more sensitive than others.
 Data classification, security policy, and risk analysis are related functions that organizations use in conjunction to enhance security:
@@ -23,8 +23,8 @@ Therefore, data classification policies and risk analysis are separate concepts 
 
 Data clasification is required to categorize data in the database to be mask in a way that conveys the sensitivity of information. This classifciation and analysis will be performed by the business analysis, the Data Owner (Business SMEs) and the MISO (Ministry Information Security Officer)
 
-##Data Classsification Excercise
+## Data Classsification Excercise
  
 This classifciation and analysis will be performed by the business analysis, the Data Owner (Business SMEs) and the MISO (Ministry Information Security Officer) using a generated spreadsheet of the Database information schema. The Data Classification (DC) app for Information Schema console is located here. This will generate a data classifciation spreasheet as in the link.
 
-![Design Pattern](images/Data-Classification.png)
+![Design Pattern](images/Information_schema Preview.PNG)
