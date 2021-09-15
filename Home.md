@@ -59,6 +59,13 @@ The data masking tool uses bogus algorithms for data generation. These algorithm
 | [Data Classification](Data-Classification)                                      | Transition Plan and Roadmap                                   |
 | [Versions](Versions)                                                            | Version information                                           |
 
+## Soluion Delivery Lifecycle (DevOps)
+
+This section demonstrates the set of processes that bring the development and operations . DevOps is a set of practices that automates the processes between software development and IT teams, in order that they can build, test, and release software faster and more reliably.
+
+
+![Design Pattern](images/devops.png)
+
 
 ## Performance Tips
 
