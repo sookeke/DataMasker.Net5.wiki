@@ -52,7 +52,7 @@ The data masking tool uses bogus algorithms for data generation. These algorithm
 | [Solution Delivery](Solution-Delivery-and-DevOps)                               | DevOps and Solution Delivery information                      |               
 | [Integrations](Integrations)                                                    | Data Masker Integrations design information                   |          
 | [API](API)                                                                      | Data Masker Libraries and External API information            |     
-| [Validation Check](Validation check                 )                           | Security Validation Check                                     |
+| [Validation Check](Validation-Check)                                            | Security Validation Check                                     |
 | [Configuration](APP)                                                            | PIMS Application information                                  |
 | [DevOps CI/CD](Configuration)                                                   | DevOps documentation                                          |
 | [Code Quality](Code-Quality)                                                    | Code Quality information                                      |
