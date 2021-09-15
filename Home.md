@@ -27,8 +27,8 @@ The Goal of data masking is to maintain the same structure of data so that it wi
 
 Personally-identifiable information (PII) is common to most data masking requirements. PII is any data that can be used to identify a living person, and includes such elements as name, date of birth, National Identification Number, address details, phone numbers or email addresses, disabilities, gender identity or sexual orientation, court orders, electronic wage slips, union affiliations, biometric and 'distinguishing feature' information, references to the serial number of devices such as laptops that are associated with, or assigned to, a person. Names, addresses, phone numbers, and credit card details are examples of data that require protection of the information content from inappropriate visibility. Live production database environments contain valuable and confidential data—access to this information is tightly controlled
 
-# The Data Masking Tool
+## The Data Masking Tool
 The Data Masking tool comprises of 3 different stages;
-* 1. Reading or retrieving the Data to be mask from the production database into an object. 
-* 1. Masking or manipulating the retrieved data into its classified equivalent (masking rules)
-* 1. Writing the masked data into the target environment e.g. (TEST, DEV, UAT or SQL inserts)
+1. Reading or retrieving the Data to be mask from the production database into an object. 
+1. Masking or manipulating the retrieved data into its classified equivalent (masking rules)
+1. Writing the masked data into the target environment e.g. (TEST, DEV, UAT or SQL inserts)
