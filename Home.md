@@ -20,20 +20,20 @@ Data masking (also known as data sanitization, protection, data replacement and 
 
 Data masking enables organizations to generate realistic and fully functional data with similar characteristics as the original data to replace sensitive or confidential information while sharing the data with the public or interested partner
 
-## Goal
+### Goal
 The Goal of data masking is to maintain the same structure of data so that it will work in applications. This often requires shuffling and replacement algorithms that leaves data such as number and data intact.
 
- ## What sort of data needs to be masked?
+### What sort of data needs to be masked?
 
 Personally-identifiable information (PII) is common to most data masking requirements. PII is any data that can be used to identify a living person, and includes such elements as name, date of birth, National Identification Number, address details, phone numbers or email addresses, disabilities, gender identity or sexual orientation, court orders, electronic wage slips, union affiliations, biometric and 'distinguishing feature' information, references to the serial number of devices such as laptops that are associated with, or assigned to, a person. Names, addresses, phone numbers, and credit card details are examples of data that require protection of the information content from inappropriate visibility. Live production database environments contain valuable and confidential data—access to this information is tightly controlled
 
-## The Data Masking Tool
+### The Data Masking Tool
 The Data Masking tool comprises of 3 different stages;
 1. Reading or retrieving the Data to be mask from the production database into an object. 
 1. Masking or manipulating the retrieved data into its classified equivalent (masking rules)
 1. Writing the masked data into the target environment e.g. (TEST, DEV, UAT or SQL inserts)
 
-## Design Pattern
+### Design Pattern
 
 The data masker solution architecture is designed using the Repository Architecture pattern as part of the Domain-Driven Design (DDD) architecture patterns framework. Repositories are classes or components that encapsulate the logic required to access data sources. They centralize common data access functionality, providing better maintainability and decoupling the infrastructure or technology used to access databases from the domain model layer. 
 
@@ -42,3 +42,28 @@ A repository performs the tasks of an intermediary between the domain model laye
 ![Design Pattern](images/repositoryPattern.png)
 
 The data masking tool uses bogus algorithms for data generation. These algorithm are link to a data type respectively. 
+
+## Overview
+
+| Subject                                                                         | Description                                                   |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------- |                            |
+| [GitHub Workflow](GitHub-Workflow)                                              | How we use git and GitHub                                     |
+| [Architecture](Solution-Architecture)                                                    | Data Masker architecture design information                   |       |
+| [Solution Delivery](Solution-Delivery-and-DevOps)                                                     | DevOps and Solution Delivery information                      |               |
+| [Integrations](Integrations)                                                    | Data Masker Integrations design information                   |          |
+| [API](API)                                                                      | Data Masker Libraries and External API information            |     |
+| [Validation Check](Validation check                 )                           | Security Validation Check                                 |
+| [Configuration](APP)                                                            | PIMS Application information                                  |
+| [DevOps CI/CD](Configuration)                                                   | DevOps documentation                                          |
+| [Code Quality](Code-Quality)                                                    | Code Quality information                                      |
+| [Data Classification](Data-Classification)                                      | Transition Plan and Roadmap                                   |
+| [Versions](Versions)                                                            | Version information                                           |
+| [Bulk Agency Transfer](https://github.com/bcgov/PIMS/wiki/Agency-Bulk-Transfer) | How to bulk transfer properties to another agency             |
+
+## Performance Tips
+
+Shuffle has been tested to take longer time depending on the number of records. To improve performance, limit the numer of shuffle used or preferably use other masking type to achieve the same result.
+Ensure the data classification is done correctly: wrong classifcation will let to error handling which may reduce system performance
+Have a clean data. The data masking tool try to clean up the  data before outputing the results. For example, Date field with Varchar type contains wrong data type like string or empty string. In this case, the data masking tool will clean up all irregular data in the column to a matched datetime data. E,.g. Empty string will be converted to a default dateTime type.
+Big data are cached in the CPU stack memory, therefore; masking a big data object (DataTables with more than  1 Million records) will require a good CPU memory for a good performance.
+Oracle DataSource uses ArrayBinding to write data into the Database. This improve performance by 50%.
