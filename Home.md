@@ -53,12 +53,12 @@ The data masking tool uses bogus algorithms for data generation. These algorithm
 | [Integrations](Integrations)                                                    | Data Masker Integrations design information                   |          
 | [API](API)                                                                      | Data Masker Libraries and External API information            |     
 | [Validation Check](Validation-Check)                                            | Security Validation Check                                     |
-| [Configuration](APP)                                                            | PIMS Application information                                  |
+| [Configuration](Configuration)                                                  | PIMS Application information                                  |
 | [DevOps CI/CD](Configuration)                                                   | DevOps documentation                                          |
 | [Code Quality](Code-Quality)                                                    | Code Quality information                                      |
 | [Data Classification](Data-Classification)                                      | Transition Plan and Roadmap                                   |
 | [Versions](Versions)                                                            | Version information                                           |
-| [Bulk Agency Transfer](https://github.com/bcgov/PIMS/wiki/Agency-Bulk-Transfer) | How to bulk transfer properties to another agency             |
+
 
 ## Performance Tips
 
