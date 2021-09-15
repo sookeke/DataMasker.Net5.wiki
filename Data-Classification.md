@@ -15,11 +15,11 @@ Therefore, data classification policies and risk analysis are separate concepts 
 
 ### Common Terms
 
-*Sensitive Data
-*PII
-*Compliance
-*Governance
-*Business Sensitive
+* Sensitive Data
+* PII
+* Compliance
+* Governance
+* Business Sensitive
 
 Data clasification is required to categorize data in the database to be mask in a way that conveys the sensitivity of information. This classifciation and analysis will be performed by the business analysis, the Data Owner (Business SMEs) and the MISO (Ministry Information Security Officer)
 
